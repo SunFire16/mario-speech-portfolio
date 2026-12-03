@@ -1,0 +1,9 @@
+.git
+.vercel
+.env
+.env.*
+node_modules
+tools/
+videos-inbox/
+*.bat
+README.md

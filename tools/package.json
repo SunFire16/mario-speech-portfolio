@@ -1,0 +1,10 @@
+{
+  "name": "mario-speech-video-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatic video compression and publishing tools for Mario's Speech & Conversation Workshop portfolio.",
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}

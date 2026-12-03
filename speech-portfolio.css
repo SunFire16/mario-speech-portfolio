@@ -1,0 +1,548 @@
+/* Minimalist Speech Portfolio additions: 10-speech navigation, holographic ornaments, adaptive speech theater */
+
+/* ---------- Header: sleek desktop Speeches dropdown & mobile 10-speech drawer ---------- */
+.nav-speeches-wrap {
+    position: relative;
+}
+
+.nav-speeches-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .5rem .85rem;
+    border: 1px solid transparent;
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink-soft);
+    font: 600 .86rem/1.2 var(--font-sans);
+    cursor: pointer;
+    transition: color .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.nav-speeches-trigger:hover,
+.nav-speeches-trigger[aria-expanded="true"],
+.nav-speeches-trigger.has-active {
+    color: #fff;
+    background: rgba(var(--saber-rgb, 56, 189, 248), .12);
+    border-color: rgba(var(--saber-rgb, 56, 189, 248), .34);
+}
+
+.nav-caret {
+    font-size: .72rem;
+    transition: transform .22s ease;
+}
+
+.nav-speeches-trigger[aria-expanded="true"] .nav-caret {
+    transform: rotate(180deg);
+}
+
+.nav-count-pill {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    padding: .1rem .42rem;
+    border-radius: 99px;
+    background: rgba(var(--saber-rgb, 56, 189, 248), .16);
+    color: var(--saber-core);
+}
+
+.speeches-dropdown {
+    position: absolute;
+    top: calc(100% + .65rem);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(560px, 90vw);
+    padding: .75rem;
+    border-radius: 16px;
+    border: 1px solid rgba(154, 196, 234, .26);
+    background: rgba(5, 11, 22, .96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .82), inset 0 1px rgba(255, 255, 255, .07);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .35rem;
+    z-index: 1200;
+}
+
+.speeches-dropdown[hidden] {
+    display: none !important;
+}
+
+.speech-drop-item {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    padding: .55rem .72rem;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: background .18s ease, border-color .18s ease, color .18s ease;
+}
+
+.speech-drop-item:hover {
+    background: rgba(var(--saber-rgb, 56, 189, 248), .12);
+    border-color: rgba(var(--saber-rgb, 56, 189, 248), .28);
+    color: #fff;
+}
+
+.speech-drop-item.active {
+    background: rgba(var(--saber-rgb, 56, 189, 248), .18);
+    border-color: rgba(var(--saber-rgb, 56, 189, 248), .52);
+    color: #fff;
+}
+
+.speech-drop-code {
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    color: var(--gold-soft);
+    min-width: 1.4rem;
+}
+
+.speech-drop-meta {
+    display: grid;
+    min-width: 0;
+    flex: 1;
+}
+
+.speech-drop-title {
+    font: 600 .83rem/1.25 var(--font-sans);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.speech-drop-planet {
+    font: 400 .66rem/1.2 var(--font-mono);
+    color: var(--ink-mute);
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.speech-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex: 0 0 7px;
+    background: rgba(148, 163, 184, .32);
+    border: 1px solid rgba(148, 163, 184, .45);
+}
+
+.speech-status-dot.is-ready {
+    background: var(--saber-core);
+    border-color: #fff;
+    box-shadow: 0 0 10px var(--saber-core);
+}
+
+/* Mobile drawer shows all 10 items directly without nested dropdown */
+.nav-mobile-speeches {
+    display: none;
+}
+
+@media (max-width: 1280px) {
+    .nav-speeches-wrap {
+        display: none;
+    }
+
+    .nav-mobile-speeches {
+        display: contents;
+    }
+
+    .nav-mobile-speeches .nav-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: .6rem;
+    }
+
+    .nav-mobile-left {
+        display: inline-flex;
+        align-items: center;
+        gap: .55rem;
+        min-width: 0;
+    }
+
+    .nav-mobile-code {
+        font-family: var(--font-mono);
+        font-size: .72rem;
+        color: var(--gold-soft);
+    }
+}
+
+/* ---------- Minimalist Hero adjustments ---------- */
+.hero-course-line {
+    font-family: var(--font-mono);
+    font-size: .82rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: .9rem 0 1.4rem;
+}
+
+.hero-course-line strong {
+    color: var(--gold-soft);
+    font-weight: 600;
+}
+
+/* ---------- Home: 10-Speech Holocron Index Grid ---------- */
+.speech-index-section {
+    margin: 2.5rem 0 3rem;
+}
+
+.speech-index-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .8rem;
+    margin-bottom: 1.25rem;
+}
+
+.speech-index-head h2 {
+    margin: .2rem 0 0;
+    font: 400 clamp(1.55rem, 3vw, 2.2rem)/1.12 var(--font-epic);
+    color: var(--ink);
+}
+
+.speech-index-counter {
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    letter-spacing: .08em;
+    color: var(--saber-core);
+    padding: .35rem .75rem;
+    border-radius: 99px;
+    border: 1px solid rgba(var(--saber-rgb, 56, 189, 248), .32);
+    background: rgba(var(--saber-rgb, 56, 189, 248), .08);
+}
+
+.speech-index-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+    gap: .9rem;
+}
+
+.speech-holo-card {
+    position: relative;
+    display: grid;
+    gap: .48rem;
+    padding: 1.05rem 1.15rem;
+    border-radius: 14px;
+    border: 1px solid rgba(154, 196, 234, .18);
+    background: rgba(8, 17, 34, .78);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease, background .24s ease;
+}
+
+.speech-holo-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(var(--saber-rgb, 56, 189, 248), .14), transparent 60%);
+    opacity: 0;
+    transition: opacity .24s ease;
+    pointer-events: none;
+}
+
+.speech-holo-card:hover::before {
+    opacity: 1;
+}
+
+.speech-holo-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(var(--saber-rgb, 56, 189, 248), .55);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .55), 0 0 24px rgba(var(--saber-rgb, 56, 189, 248), .14);
+}
+
+.speech-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .1em;
+    color: var(--gold-soft);
+}
+
+.speech-card-title {
+    margin: 0;
+    font: 600 1.02rem/1.25 var(--font-sans);
+    color: #fff;
+}
+
+.speech-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    color: var(--ink-mute);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    margin-top: .2rem;
+}
+
+/* ---------- Compact Kyber Crystal Bar (pure aesthetic control) ---------- */
+.kyber-compact-bar {
+    margin: 2rem 0;
+    padding: 1rem 1.25rem;
+    border-radius: 16px;
+    border: 1px solid rgba(154, 196, 234, .18);
+    background: rgba(7, 15, 30, .74);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.kyber-compact-meta {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    min-width: 0;
+}
+
+.kyber-compact-label {
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+}
+
+.kyber-compact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.kyber-compact-buttons .kyber-btn {
+    padding: .42rem .78rem;
+    font-size: .78rem;
+    min-height: 40px;
+}
+
+/* ---------- Full-Stage Pure Decorative Vader Corridor (no prose wall) ---------- */
+.vader-corridor-section.vader-pure-stage {
+    padding: clamp(1rem, 2.5vw, 1.8rem);
+}
+
+.vader-pure-stage .vader-hallway-stage {
+    width: 100%;
+    min-height: clamp(240px, 42vw, 440px);
+}
+
+/* ---------- Pure Decorative Grievous Hologram Chamber (zero quiz/checklist text) ---------- */
+.grievous-holo-module {
+    margin: 2.5rem 0;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 85%, rgba(56, 189, 248, .15), rgba(4, 10, 22, .94) 68%);
+    border-color: rgba(103, 212, 245, .32);
+}
+
+.grievous-holo-stage {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem 1rem 2.2rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.grievous-holo-stage .grievous-saber-rack {
+    max-width: 390px;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.grievous-holo-stage .grievous-cinema {
+    position: relative;
+    margin: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(110, 220, 255, .35);
+    box-shadow: 0 0 42px rgba(56, 189, 248, .22), inset 0 0 36px rgba(56, 189, 248, .18);
+}
+
+.grievous-holo-stage .grievous-cinema img {
+    filter: saturate(.82) contrast(1.06) drop-shadow(0 0 18px rgba(56, 189, 248, .3));
+}
+
+.grievous-holo-scanlines {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(125, 225, 255, .09) 0px, transparent 2px 5px);
+    mix-blend-mode: screen;
+    animation: holoFlicker 5s ease-in-out infinite;
+}
+
+.holo-projector-rings {
+    width: min(320px, 78%);
+    height: 22px;
+    margin-top: .85rem;
+    border-radius: 50%;
+    border: 1px solid rgba(103, 212, 245, .52);
+    background: radial-gradient(ellipse at center, rgba(103, 212, 245, .36), transparent 72%);
+    box-shadow: 0 0 24px rgba(56, 189, 248, .4);
+    animation: holoPulse 3.2s ease-in-out infinite;
+}
+
+@keyframes holoFlicker {
+    0%, 96%, 100% { opacity: .65; }
+    97% { opacity: .35; }
+    98% { opacity: .82; }
+}
+
+@keyframes holoPulse {
+    0%, 100% { transform: scaleX(1); opacity: .75; }
+    50% { transform: scaleX(1.04); opacity: 1; }
+}
+
+/* ---------- Minimalist Inter Milan Gallery (visual showcase, no text drawer) ---------- */
+.inter-museum.inter-minimal .museum-heading p,
+.inter-museum.inter-minimal .museum-footnote {
+    display: none;
+}
+
+.inter-museum.inter-minimal .jersey-gallery {
+    margin-bottom: 0;
+}
+
+.inter-museum.inter-minimal .jersey-case {
+    cursor: default;
+}
+
+/* ---------- Adaptive Speech Video Theater (Portrait 9:16 & Landscape 16:9) ---------- */
+.speech-theater-shell {
+    margin: 1.5rem 0 2.5rem;
+}
+
+.speech-video-meta-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin-bottom: .9rem;
+    font-family: var(--font-mono);
+    font-size: .74rem;
+    letter-spacing: .08em;
+    color: var(--saber-core);
+}
+
+.speech-duration-chip {
+    padding: .24rem .62rem;
+    border-radius: 99px;
+    border: 1px solid rgba(var(--saber-rgb, 56, 189, 248), .36);
+    background: rgba(var(--saber-rgb, 56, 189, 248), .1);
+    color: var(--ink);
+}
+
+.video-transmission-window.is-portrait video {
+    width: min(100%, 24rem);
+    max-height: 76vh;
+    aspect-ratio: 9 / 16;
+}
+
+.video-transmission-window.is-landscape video {
+    width: 100%;
+    max-width: 52rem;
+    max-height: 74vh;
+    aspect-ratio: 16 / 9;
+}
+
+.video-transmission-window .evidence-btn[data-video-start] {
+    padding: .75rem 1.35rem;
+    font-size: .95rem;
+    border-radius: 99px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .6), 0 0 20px rgba(var(--saber-rgb, 56, 189, 248), .3);
+}
+
+/* ---------- Decorative Wireframe Holocron Ornament on Speech Pages (zero text) ---------- */
+.holo-ornament-strip {
+    margin: 2rem 0 1.2rem;
+    padding: 1.35rem;
+    border-radius: 16px;
+    border: 1px solid rgba(103, 212, 245, .2);
+    background: radial-gradient(circle at 50% 50%, rgba(var(--saber-rgb, 56, 189, 248), .09), rgba(4, 9, 20, .62) 70%);
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.holo-wireframe-orb {
+    width: 112px;
+    height: 112px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.holo-wireframe-orb svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--saber-core);
+    fill: none;
+    filter: drop-shadow(0 0 12px rgba(var(--saber-rgb, 56, 189, 248), .45));
+    transition: transform .7s cubic-bezier(.22, 1, .36, 1);
+}
+
+.holo-wireframe-orb:hover svg,
+.holo-wireframe-orb.is-spun svg {
+    transform: rotate(180deg) scale(1.06);
+}
+
+.holo-orb-ring {
+    transform-origin: 50px 50px;
+    animation: holoOrbitSpin 16s linear infinite;
+}
+
+.holo-orb-ring-rev {
+    transform-origin: 50px 50px;
+    animation: holoOrbitSpin 22s linear infinite reverse;
+}
+
+@keyframes holoOrbitSpin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .holo-orb-ring,
+    .holo-orb-ring-rev,
+    .grievous-holo-scanlines,
+    .holo-projector-rings {
+        animation: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .speech-index-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: .65rem;
+    }
+
+    .speech-holo-card {
+        padding: .85rem;
+    }
+
+    .kyber-compact-bar {
+        padding: .85rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .speech-index-grid {
+        grid-template-columns: 1fr;
+    }
+}

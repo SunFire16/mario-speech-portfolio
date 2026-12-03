@@ -1,0 +1,314 @@
+/* Readable typography, cinematic exhibits, and a quieter reading surface. */
+:root { font-size: 18px; --text-body: #d4dce6; --text-dim: #acbdce; --reading-measure: 70ch; }
+body { line-height: 1.8; }
+p { text-wrap: pretty; }
+:is(.hero-lead-text,.holocron-panel p,.vader-literary-info p,.grievous-info p,.yoda-left p,.matchday-crests-col p,.maul-intro,.maul-side-box p,.atlas-display p,.council-closing-text,.widget-helper-desc,.chamber-desc,.grand-chamber .chamber-desc) { font-size: 1rem; line-height: 1.85; }
+:is(.panel-columns p,.hero-lead-text,.vader-literary-info p) { max-width: var(--reading-measure); }
+:is(.panel-title,.vader-heading,.section-main-title,.sector-hero-heading,.epic-hero-title) { text-wrap: balance; }
+:is(.holocron-panel,.holocron-terminal-card,.special-sector-module) { background: linear-gradient(145deg,rgba(15,25,41,.98),rgba(6,12,23,.985)); }
+:is(.telemetry-strip,.panel-code,.panel-tag,.kicker-mono,.terminal-top-bar,.terminal-footer-bar,.module-top-ribbon,.yoda-tag,.q-header,.atlas-coord,.chamber-code,.chamber-status-pill,.m-side-tag,.jump-small,.pod-caption,.caption-stars,.caption-badges,.theater-top-hud,.vader-kicker,.hallway-prompt-badge,.db-counter,.orbit-eyebrow,.orbit-window-meta,.hyper-tag,.c-lbl) { font-size: .78rem; line-height: 1.65; letter-spacing: .055em; }
+:is(.db-tab,.kyber-btn,.yoda-btn,.atlas-btn,.q-opt-btn,.btn-terminal-action,.btn-cruise-toggle,.btn-cruise-exit,.orbit-explore,.btn-vader-ignite,.club-pill) { font-size: .86rem; line-height: 1.5; min-height: 46px; }
+:is(.caption-role,.db-sub-text,.yoda-def,.q-text,.q-feedback,.t-quote,.f-sub,.footer-right,.footer-anniversary-banner) { font-size: .92rem; }
+.db-quote-text { font-size: 1.17rem; line-height: 1.65; }
+.yoda-example { font-size: .92rem; line-height: 1.75; }
+.hero-lead-text { max-width: 61ch; }
+.epic-hero-title { font-size: clamp(2.35rem,4.6vw,3.65rem); line-height: 1.15; }
+.holocron-badge-pill { font-size: .76rem; letter-spacing: .035em; border-radius: 8px; }
+.hero-actions { gap: .85rem; }
+.btn-holocron { font-size: .92rem; }
+.container { max-width: 1280px; }
+.header-container { max-width: 1510px; gap: .7rem; }
+.brand-title { font-size: .82rem; }
+.brand-subtitle { font-size: .65rem; letter-spacing: .02em; }
+.nav-link { font-size: .8rem; padding-inline: .52rem; }
+.nav-list { gap: .05rem; }
+.header-right-controls { gap: .45rem; }
+.btn-hyperdrive-toggle { font-size: .73rem; padding: .5rem .75rem; min-height: 44px; }
+.reading-size-toggle { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .35rem .65rem; background: #101e31; color: #dce9f6; border: 1px solid #7894ac4a; border-radius: 7px; cursor: pointer; font: 700 1rem var(--font-sans); }
+.reading-size-toggle span { font-size: .7rem; font-weight: 500; }
+.reading-size-toggle[aria-pressed="true"] { border-color: #d8c18c; color: #e4ce9d; }
+body.large-reading { --reading-measure: 65ch; }
+body.large-reading :is(.hero-lead-text,.holocron-panel p,.vader-literary-info p,.grievous-info p,.yoda-left p,.matchday-crests-col p,.maul-intro,.maul-side-box p,.atlas-display p,.council-closing-text,.chamber-desc,.db-sub-text,.yoda-def,.yoda-example,.q-text,.museum-heading p,.museum-detail p) { font-size: 1.14rem; line-height: 1.9; }
+.orbital-window { min-height: 330px; padding-bottom: 1.5rem; background: linear-gradient(0deg,#02050df5,transparent 57%); }
+.orbit-window-title { font-size: clamp(1.2rem,2.4vw,1.8rem); }
+.orbit-window-meta { max-width: 58ch; }
+.orbit-eyebrow { color: #c2d5e6; }
+.orbit-controls { width: min(900px,calc(100% - 2rem)); gap: 1rem; }
+.orbit-controls p { font-size: .85rem; }
+.sky-pattern-toggle,.btn-record-prev,.quiz-next,.museum-view-toggle { cursor: pointer; font: 600 .85rem var(--font-sans); min-height: 44px; padding: .55rem .85rem; border-radius: 7px; border: 1px solid #91acc53d; color: #dce7ee; background: #132338; }
+.sky-pattern-toggle { flex: 0 0 auto; }
+.sky-pattern-toggle[aria-pressed="false"] { color: #aab7c6; background: #0a1423; }
+.holocron-standby-chamber.grand-chamber,.theater-screen-standby.grand-chamber { min-height: 320px; padding: 2.5rem 1.75rem; }
+.grand-chamber .chamber-title { font-size: clamp(1.5rem,2.5vw,2rem); }
+.chamber-astrogation-icon.large-icon { width: 80px; height: 80px; margin-bottom: 1.2rem; }
+.chamber-core { font-size: 1.8rem; }
+.databank-tabs { gap: .55rem; }
+.db-tab { padding: .7rem .5rem; border-radius: 8px; }
+.databank-screen { min-height: 235px; padding: 1.6rem; text-align: left; background: radial-gradient(ellipse at 90% 0,#18375180,transparent 65%),#050b15; }
+.hologram-icon { font-size: 1.75rem; }
+.terminal-footer-bar { gap: .7rem; }
+.kyber-selector-grid { gap: .6rem; }
+.kyber-btn { padding: .75rem .45rem; gap: .6rem; }
+.crystal-gem { width: 18px; height: 24px; border-radius: 5px 1px; box-shadow: inset 3px 1px 4px #ffffff66,0 0 12px currentColor; }
+.forge-saber-chamber { padding-block: 1.75rem; }
+.yoda-pills { gap: .65rem; }
+.yoda-btn { padding: .7rem .9rem; }
+.yoda-right-screen { box-shadow: inset 0 2px 20px #0004; border-left: 3px solid #4b9d85; }
+.yoda-example { display: block; border-top: 1px solid #90b9a523; padding-top: .8rem; margin-top: .85rem; color: #8bdbb7; }
+.atlas-display { position: relative; overflow: hidden; padding: 1.75rem; background: radial-gradient(circle at 100% 0,#357ca140,transparent 40%),#060e1b; }
+.atlas-display[data-world="tatooine"] { background: radial-gradient(circle at 100% 0,#b9904545,transparent 50%),#100f14; }
+.atlas-display[data-world="coruscant"] { background: radial-gradient(circle at 100% 0,#8679bf40,transparent 50%),#0d1020; }
+.atlas-selector { gap: .7rem; }
+.atlas-btn { text-align: left; padding: .75rem 1rem; }
+.maul-side-box { padding: 1.4rem; background: #160d17; border-color: #9d5b6755; }
+.maul-side-box h5 { font-size: 1.15rem; }
+.quiz-progress { font: .78rem var(--font-mono); color: #d6bf86; margin: .85rem 0; }
+.q-opt-btn { padding: .8rem 1rem; }
+.q-opt-btn.is-correct { background: #12362d; border-color: #62b994; color: #dcfff2; }
+.q-opt-btn.is-wrong { background: #3d1822; border-color: #aa6172; color: #ffe0e9; }
+.q-feedback { min-height: 3.5em; margin-top: 1rem; line-height: 1.7; }
+.quiz-next { margin-top: .75rem; width: 100%; }
+.quiz-next:disabled { cursor: default; opacity: .45; }
+/* An actual movie still preserves Vader's stance, grip, and blade direction. */
+.corridor-content-grid { grid-template-columns: minmax(0,.9fr) minmax(0,1.12fr); gap: 2.25rem; }
+.vader-hallway-stage { min-height: 0; background: #020204; border-color: #a8757e38; }
+.vader-film { position: relative; width: 100%; aspect-ratio: 4/5; overflow: hidden; background: #000; }
+.vader-film-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; filter: brightness(.065) saturate(.1); transition: filter .5s ease; }
+.vader-film-plasma { position: absolute; width: 100%; height: 100%; inset: 0; overflow: hidden; pointer-events: none; }
+.vader-film-plasma path { fill: none; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .25s ease-out; }
+.vader-ignition-aura { stroke: #ee263a; stroke-width: 8px; filter: blur(5px); }
+.vader-ignition-core { stroke: #fff1e7; stroke-width: 2.4px; }
+.vader-film-shadow { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 60%,transparent 35%,#0009); pointer-events: none; }
+.vader-ignited .vader-film-image { filter: brightness(1.15) saturate(.82); transition-delay: .13s; }
+.vader-ignited .vader-film-plasma path { stroke-dashoffset: 0; }
+.vader-corridor-section { padding: 2rem; }
+.vader-kicker { color: #ed9da7; letter-spacing: .08em; }
+.hallway-prompt-badge { font-size: .73rem; border-radius: 6px; background: #10070bee; }
+.grievous-saber-rack { padding: 0 0 1rem; overflow: hidden; background: #080f17; }
+.grievous-cinema { position: relative; width: 100%; aspect-ratio: 2/3; overflow: hidden; border-radius: 12px 12px 0 0; }
+.grievous-cinema img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.grievous-cinema::after { content: ''; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 -50px 70px -35px #050c14; }
+.grievous-cinema-blades { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.g-film-aura { fill: none; stroke-width: 13px; stroke-linecap: round; filter: blur(4px); }
+.g-film-aura .blue { stroke: #64c8ff; }
+.g-film-aura .green { stroke: #65f7a1; }
+.g-film-core { stroke: #edfff8; stroke-width: 3px; fill: none; stroke-linecap: round; }
+.grievous-saber-rack .g-saber { margin-inline: 1rem; }
+.grievous-saber-rack .g-label { font-size: .79rem; flex-basis: 190px; }
+.spinning .grievous-plasma { animation: none; }
+/* RED FIVE: the scene is a little practice game, not fabricated course progress. */
+.targeting-computer-screen { padding: 1rem; border: 1px solid #b8a77488; background: #030b12; }
+.trench-hud { display: flex; justify-content: space-between; gap: 1rem; font: .78rem var(--font-mono); color: #d7c18d; padding: .5rem .25rem 1rem; }
+.trench-arena { height: 300px; position: relative; overflow: hidden; border: 1px solid #7b9c9d4d; background: radial-gradient(ellipse at 50% 48%,#162d39,#030810 75%); cursor: crosshair; touch-action: none; }
+.trench-perspective { position: absolute; inset: -35%; background: repeating-conic-gradient(from 15deg at 50% 50%,transparent 0deg 23deg,#6fa6ab25 23deg 23.4deg,transparent 23.4deg 45deg); transform: scaleY(.8); }
+.trench-perspective::after { content: ''; position: absolute; inset: 25%; border: 1px solid #80a8a861; box-shadow: 0 0 0 28px #0000,0 0 0 29px #80a8a831,0 0 0 80px #0000,0 0 0 81px #80a8a821; }
+.trench-port { position: absolute; left: 58%; top: 43%; width: 26px; height: 26px; transform: translate(-50%,-50%); border: 2px solid #e4c878; border-radius: 4px; background: #090e12; box-shadow: 0 0 18px #c6a6494d; transition: left .35s ease,top .35s ease; }
+.trench-port::after { content: ''; position: absolute; inset: 5px; border: 1px solid #e4c87888; }
+.trench-aim { position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; transform: translate(-50%,-50%); border: 1px solid #93e6d8; border-radius: 50%; pointer-events: none; }
+.trench-aim::before,.trench-aim::after { content: ''; position: absolute; background: #b1efe1; }
+.trench-aim::before { width: 66px; height: 1px; left: -10px; top: 23px; }
+.trench-aim::after { height: 66px; width: 1px; top: -10px; left: 23px; }
+.trench-arena.locked .trench-aim { border-color: #f2d690; box-shadow: 0 0 14px #e9cb7555; }
+.trench-arena.fired::after { content: ''; position: absolute; inset: 0; border: 3px solid #99d7d4; animation: shotEcho .5s ease both; pointer-events: none; }
+@keyframes shotEcho { to { opacity: 0; transform: scale(.96); } }
+.trench-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; text-align: left; }
+.trench-footer p { max-width: 50ch; font-size: .87rem; color: #b6c8d6; }
+#trenchFeedback { min-height: 2em; font-size: .92rem; color: #c9dccd; padding-top: .8rem; text-align: left; }
+.t-dist { display: block; font-size: .76rem; color: #a4b9c4; text-align: left; letter-spacing: .05em; }
+/* One inhabited destination: an atmospheric descent into a warm, quiet shirt gallery. */
+.inter-museum { margin-top: 3rem; isolation: isolate; }
+.museum-descent { height: 205px; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 115%,#d0ae7140,transparent 65%),linear-gradient(0deg,#192c3e,#152b3b25,transparent); border-bottom: 1px solid #b8a17a45; }
+.descent-route { display: block; position: absolute; height: 150px; top: 0; left: 50%; border-left: 1px dashed #c6ad7955; transform: rotate(-23deg); transform-origin: top; }
+.descent-orbit,.descent-ground { position: absolute; font: .75rem var(--font-mono); letter-spacing: .14em; color: #c9b78e; }
+.descent-orbit { top: 12px; left: 1rem; }
+.descent-ground { right: 1rem; bottom: 21px; z-index: 2; }
+.museum-skyline { position: absolute; width: 100%; height: 72px; bottom: 0; background: linear-gradient(90deg,#040b13 4%,transparent 4% 7%,#040b13 7% 12%,transparent 12% 14%,#040b13 14% 19%,transparent 19% 20%,#040b13 20% 31%,transparent 31% 34%,#040b13 34% 38%,transparent 38% 42%,#040b13 42% 55%,transparent 55% 60%,#040b13 60% 71%,transparent 71% 75%,#040b13 75% 81%,transparent 81% 87%,#040b13 87%),linear-gradient(0deg,#040b13 43%,transparent 43%); clip-path: polygon(0 45%,7% 45%,7% 20%,14% 20%,14% 50%,23% 50%,23% 35%,31% 35%,31% 50%,39% 50%,39% 13%,44% 13%,44% 38%,49% 38%,49% 0,51% 0,51% 38%,56% 38%,56% 22%,62% 22%,62% 45%,71% 45%,71% 10%,76% 10%,76% 39%,86% 39%,86% 22%,93% 22%,93% 50%,100% 50%,100% 100%,0 100%); }
+.museum-interior { position: relative; overflow: hidden; padding: clamp(1.25rem,4vw,2.75rem); border: 1px solid #bca57540; border-radius: 0 0 20px 20px; background: radial-gradient(ellipse at 50% 0,#bca77d17,transparent 50%),linear-gradient(150deg,#18202b,#0a101b 55%,#121b28); box-shadow: 0 40px 90px #0006,inset 0 1px 0 #e4d3af18; }
+.museum-interior::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(90deg,transparent 0 190px,#bca77d06 190px 191px); }
+.museum-heading { position: relative; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 2rem; align-items: center; margin-bottom: 2rem; }
+.museum-kicker { font: .76rem var(--font-mono); color: #ceba8c; letter-spacing: .12em; line-height: 1.6; }
+.museum-heading h3 { font: 600 clamp(1.75rem,3.5vw,2.8rem)/1.25 var(--font-epic); color: #f1e7d4; margin: .7rem 0 1rem; }
+.museum-heading p { max-width: 65ch; color: #bec8d2; font-size: .98rem; line-height: 1.8; }
+.museum-view-toggle { border-color: #b8a37866; background: #302d264d; color: #eddfbf; }
+.jersey-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.15rem; position: relative; }
+.jersey-case { position: relative; overflow: hidden; min-width: 0; padding: 0; cursor: pointer; text-align: left; border: 1px solid #9eacb52c; border-radius: 5px 5px 10px 10px; background: linear-gradient(120deg,#e4e9e705,transparent 35%),radial-gradient(ellipse at 50% 20%,#899bb522,#050b14 80%); color: #e5e9ed; box-shadow: 0 18px 25px -15px #000b,inset 0 0 35px #0009; transition: border-color .25s,box-shadow .25s,transform .25s; }
+.jersey-case.selected { border-color: #ccb682a6; box-shadow: 0 18px 28px -15px #000c,inset 0 0 45px #a7904710; }
+.case-light { display: block; position: absolute; width: 58%; height: 3px; top: 0; left: 21%; background: #ece0bf; box-shadow: 0 0 13px #f4dfa588,0 15px 45px #f4dfa525; z-index: 1; }
+.case-number { position: absolute; top: 15px; left: 15px; font: .65rem var(--font-mono); color: #aeb8bf; letter-spacing: .13em; }
+.shirt-stage { display: block; position: relative; padding: 2rem .5rem 0; background: linear-gradient(110deg,transparent 40%,#ffffff04 41% 46%,transparent 47%); }
+.shirt-stage::after { content: ''; position: absolute; width: 60%; height: 16px; border-radius: 50%; bottom: 2%; left: 20%; background: #000; opacity: .7; filter: blur(9px); z-index: -1; }
+.museum-shirt { display: block; width: 100%; max-width: 295px; height: auto; margin: 0 auto; filter: drop-shadow(0 9px 9px #0008); transition: transform .35s ease; }
+.jersey-front { display: none; }
+.show-fronts .jersey-back { display: none; }
+.show-fronts .jersey-front { display: inline; }
+.case-plaque { display: grid; padding: 1rem 1.1rem 1.1rem; gap: .2rem; border-top: 1px solid #ab967939; background: linear-gradient(120deg,#222930,#10161f); }
+.case-plaque strong { font: 600 1.1rem var(--font-sans); color: #efebdf; }
+.case-plaque > span:last-child { font: .83rem var(--font-sans); color: #bac4cc; }
+.case-era { font: .7rem var(--font-mono); color: #d1ba89; letter-spacing: .07em; }
+.museum-detail { display: grid; grid-template-columns: 95px 1fr; gap: 1.5rem; align-items: start; margin-top: 1.8rem; padding: 1.5rem; border: 1px solid #bca57835; border-radius: 10px; background: #050b13a8; }
+.museum-detail-number { font: 600 4.5rem/1 var(--font-sci); color: #c0ab79; opacity: .8; }
+.museum-detail h4 { font: 600 1.3rem/1.4 var(--font-epic); color: #e5dcc9; margin: .4rem 0 .6rem; }
+.museum-detail p { font-size: .98rem; color: #c5cdd6; max-width: 68ch; }
+.museum-detail a,.museum-footnote a { color: #ddc89a; text-underline-offset: 4px; }
+.museum-detail a { font-size: .83rem; display: inline-block; margin-top: .7rem; }
+.museum-footnote { font-size: .78rem; color: #9baab7; margin-top: 1.25rem; line-height: 1.7; }
+.visual-credits { padding-block: 1rem; color: #9bafc3; }
+.visual-credits p { font-size: .78rem; line-height: 1.7; }
+.visual-credits a { color: #b8d7e8; text-underline-offset: 3px; }
+@media (hover:hover) and (pointer:fine) { .jersey-case:hover { transform: translateY(-4px); border-color: #c9b98b88; } .jersey-case:hover .museum-shirt { transform: rotate(-1deg) scale(1.025); } }
+@media (max-width: 1280px) {
+ .main-nav { position: absolute; top: 100%; left: 0; width: 100%; background: #050d1afc; border-bottom: 1px solid #93b7d15c; padding: 1rem 1.5rem; max-height: calc(100dvh - 120px); overflow-y: auto; clip-path: polygon(0 0,100% 0,100% 0,0 0); transition: clip-path .25s ease; }
+ .main-nav:not(.open) { visibility: hidden; pointer-events: none; }
+ .main-nav.open { visibility: visible; pointer-events: auto; clip-path: polygon(0 0,100% 0,100% 100%,0 100%); }
+ .nav-list { flex-direction: column; align-items: stretch; }
+ .nav-link { display: block; font-size: .95rem; min-height: 48px; padding: .6rem .85rem; }
+ .mobile-menu-btn { display: flex; }
+}
+@media (max-width: 920px) { .corridor-content-grid { grid-template-columns: 1fr; } .vader-film { max-height: 590px; } .jersey-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); } .museum-heading { grid-template-columns: 1fr; gap: 1rem; } .museum-view-toggle { justify-self: start; } .grievous-cinema { max-height: 720px; } }
+@media (max-width: 600px) {
+ :root { font-size: 17px; }
+ .header-container { display: grid; grid-template-columns: 1fr; padding: .65rem 1rem; row-gap: .5rem; }
+ .brand-holocron { gap: .65rem; }
+ .inter-galactic-crest { width: 35px; height: 35px; }
+ .brand-title { font-size: .83rem; letter-spacing: .025em; }
+ .brand-subtitle { font-size: .66rem; letter-spacing: .02em; }
+ .header-right-controls { justify-content: space-between; gap: .6rem; width: 100%; }
+ .btn-hyperdrive-toggle { font-size: .8rem; min-height: 44px; padding-inline: .85rem; }
+ .reading-size-toggle { min-height: 44px; padding-inline: .9rem; }
+ .reading-size-toggle span { font-size: .8rem; }
+ .mobile-menu-btn { min-width: 44px; margin-left: auto; }
+ .orbital-window { min-height: 330px; padding: 1.1rem 1rem; align-items: flex-end; gap: .75rem; }
+ .orbital-window-caption { max-width: 58%; }
+ .orbit-window-title { font-size: 1.1rem; line-height: 1.5; }
+ .orbit-window-meta { font-size: .72rem; max-width: 100%; }
+ .orbit-eyebrow { font-size: .72rem; }
+ .orbit-explore { font-size: .83rem; padding: .6rem .7rem; }
+ .telemetry-strip { font-size: .8rem; line-height: 1.7; margin-bottom: 1.5rem; gap: .8rem; padding: 1rem; }
+ .holocron-badge-pill { font-size: .76rem; padding: .65rem; line-height: 1.65; }
+ .epic-hero-title { font-size: clamp(2.15rem,9vw,3rem); }
+ .hero-lead-text { font-size: 1rem; }
+ :is(.panel-code,.panel-tag,.kicker-mono,.terminal-top-bar,.terminal-footer-bar,.module-top-ribbon,.yoda-tag,.q-header,.atlas-coord,.chamber-code,.chamber-status-pill,.m-side-tag,.jump-small,.pod-caption,.caption-stars,.caption-badges,.theater-top-hud,.vader-kicker,.db-counter) { font-size: .8rem; }
+ .panel-title { font-size: 1.4rem; }
+ :is(.holocron-panel,.holocron-terminal-card,.special-sector-module) { padding: 1.25rem; }
+ .holocron-standby-chamber.grand-chamber,.theater-screen-standby.grand-chamber { min-height: 290px; padding: 2rem 1.2rem; }
+ .grand-chamber .chamber-title { font-size: 1.65rem; }
+ .databank-tabs { grid-template-columns: 1fr; }
+ .db-tab { text-align: left; padding: .65rem .9rem; }
+ .databank-screen { padding: 1.1rem; min-height: 255px; }
+ .db-quote-text { font-size: 1.14rem; }
+ .db-sub-text { font-size: .95rem; }
+ .terminal-footer-bar { flex-wrap: wrap; }
+ .terminal-footer-bar .db-counter { flex: 1; text-align: center; }
+ .terminal-footer-bar .btn-terminal-action { font-size: .85rem; }
+ .kyber-btn { font-size: .9rem; }
+ .atlas-display { padding: 1.2rem; }
+ .atlas-btn { width: 100%; }
+ .q-opt-btn { font-size: .95rem; }
+ .q-text { font-size: 1rem; }
+ .vader-corridor-section { padding: 1rem; }
+ .vader-heading { font-size: 1.6rem; }
+ .vader-kicker { font-size: .8rem; }
+ .hallway-prompt-badge { font-size: .73rem; padding: .5rem .65rem; }
+ .btn-vader-ignite { font-size: .88rem; }
+ .grievous-saber-rack .g-label { font-size: .8rem; flex-basis: 185px; }
+ .grievous-saber-rack .g-hilt { width: 20px; }
+ .cruise-controls button { font-size: .83rem; }
+ .cruise-top-telemetry { font-size: .78rem; }
+ .cruise-stat .c-val { font-size: .8rem; }
+ .hyperspace-cruise-hud { overflow-y: auto; }
+ .trench-arena { height: 260px; }
+ .trench-hud { font-size: .73rem; }
+ .trench-footer { flex-direction: column; align-items: stretch; }
+ .trench-footer button { width: 100%; }
+ .trench-footer p { font-size: .9rem; }
+ .museum-descent { height: 170px; }
+ .museum-heading h3 { font-size: 1.85rem; }
+ .museum-heading p { font-size: 1rem; }
+ .museum-kicker { font-size: .75rem; letter-spacing: .07em; }
+ .jersey-gallery { grid-template-columns: 1fr; gap: 1.25rem; }
+ .shirt-stage { max-width: 330px; margin-inline: auto; }
+ .case-plaque { padding: 1rem 1.25rem; }
+ .case-plaque strong { font-size: 1.2rem; }
+ .case-era { font-size: .8rem; }
+ .case-plaque > span:last-child { font-size: .95rem; }
+ .museum-detail { grid-template-columns: 1fr; gap: .7rem; padding: 1.2rem; }
+ .museum-detail-number { font-size: 3rem; }
+ .museum-detail h4 { font-size: 1.35rem; }
+ .museum-detail p { font-size: 1rem; }
+ .museum-detail a { font-size: .92rem; }
+ .museum-footnote,.visual-credits p { font-size: .8rem; }
+ .orbit-controls { align-items: stretch; }
+ .sky-pattern-toggle { min-height: 44px; font-size: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) { .vader-film-image { transition: none; } .jersey-case:hover,.jersey-case:hover .museum-shirt { transform: none; } }
+
+/* Stack orbit captions on narrow screens so readable labels have the full width. */
+@media (max-width: 600px) {
+ .orbital-window { flex-direction: column; align-items: stretch; justify-content: flex-end; min-height: 360px; gap: .75rem; }
+ .orbital-window-caption { max-width: none; }
+ .orbit-window-title { max-width: none; }
+ .orbit-window-meta,.orbit-eyebrow { font-size: .78rem; }
+ .orbital-window .orbit-explore { align-self: flex-start; margin: 0; }
+}
+
+/* A single illuminated archive inside the stone-and-metal walls of Yavin IV. */
+.institutional-base { position: relative; isolation: isolate; overflow: hidden; margin-block: 3rem; padding: clamp(1.4rem,4.5vw,3.5rem); border: 1px solid #7c89876b; border-top: 3px solid #8c9b91; border-radius: 5px 5px 18px 18px; background: radial-gradient(ellipse at 50% 5%,#6593a724,transparent 60%),linear-gradient(130deg,#252e2c,#101c23 42%,#162121 80%,#30352d); box-shadow: 0 30px 65px #0008,inset 0 0 70px #0008; }
+.base-architecture { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.base-door-frame { position: absolute; inset: 12px 12px 0; border: 18px solid #72766b33; border-bottom: 0; clip-path: polygon(0 17%,13% 0,87% 0,100% 17%,100% 100%,0 100%); background: repeating-linear-gradient(0deg,transparent 0 79px,#9a9b8310 80px 82px),repeating-linear-gradient(90deg,transparent 0 159px,#b2ad8a0a 160px 162px); box-shadow: inset 0 10px 30px #000b; }
+.base-ceiling { position: absolute; top: 0; left: 14%; width: 72%; height: 18px; border-bottom: 1px solid #d4ddce66; background: linear-gradient(0deg,#bacbc5,#384a4a 22%,#0b141b 26%); box-shadow: 0 7px 35px #b9e4e02e; }
+.base-wall { position: absolute; top: 18%; bottom: 15%; width: 17px; border: 3px solid #283534; background: repeating-linear-gradient(0deg,#bce7ea 0 35px,#1e3135 35px 43px,#75938e 43px 44px); box-shadow: 0 0 18px #8bc4ce24; opacity: .75; }
+.base-wall-left { left: 13px; transform: perspective(400px) rotateY(20deg); }
+.base-wall-right { right: 13px; transform: perspective(400px) rotateY(-20deg); }
+.base-floor { position: absolute; bottom: 0; left: -20%; width: 140%; height: 100px; transform-origin: bottom; transform: perspective(240px) rotateX(40deg); background: repeating-linear-gradient(90deg,transparent 0 80px,#7e969b2a 81px 82px),repeating-linear-gradient(0deg,#0d181d 0 29px,#61757b47 30px 31px); border-top: 1px solid #aec8c944; }
+.base-location { display: flex; align-items: center; justify-content: center; gap: .65rem; position: relative; font: .73rem/1.7 var(--font-mono); letter-spacing: .1em; color: #c4d5cc; margin: 0 auto 1.75rem; padding: .65rem 1rem; width: fit-content; max-width: 100%; border: 1px solid #93b7af40; background: #0a171bb3; text-align: center; }
+.base-beacon { flex: 0 0 6px; width: 6px; height: 6px; border-radius: 50%; background: #b4dac4; box-shadow: 0 0 9px #87c5a8; animation: archiveBeacon 5s ease-in-out infinite; }
+.institutional-base .section-heading-block { margin-bottom: 2rem; text-align: center; }
+.institutional-base .section-main-title { max-width: 23ch; margin-inline: auto; font-size: clamp(1.65rem,3vw,2.45rem); }
+.institutional-base .kicker-mono { color: #b8c8bd; }
+.institutional-base .holo-seals-grid { position: relative; gap: 1.25rem; margin-bottom: 2rem; }
+.institutional-base .holo-seal-pod { position: relative; border-radius: 5px 5px 12px 12px; padding: 2rem 1rem 1.4rem; background: linear-gradient(115deg,#a7b6ad0b,transparent 40%),linear-gradient(165deg,#223036e8,#08131aee); border-color: #a2b0a450; box-shadow: 0 15px 24px #0006,inset 0 1px #c3d3ca17; }
+.institutional-base .holo-seal-pod::before { content: ''; position: absolute; top: 9px; height: 3px; left: 23%; right: 23%; background: #c6e3de; box-shadow: 0 0 13px #96c8c84d; }
+.institutional-base .featured-pod::before { background: #e5d4a8; box-shadow: 0 0 13px #c7b58d4d; }
+.institutional-base .seal-medallion-frame { width: clamp(140px,16vw,195px); height: auto; aspect-ratio: 1; border: 3px solid #a5c1ba; box-shadow: 0 10px 24px #0009,0 0 0 7px #40565845,0 0 0 8px #a5c1ba30; }
+.institutional-base .gold-medallion { border-color: #c8b785; box-shadow: 0 10px 24px #0009,0 0 0 7px #6f624445,0 0 0 8px #d4c28b30; }
+.institutional-base .pod-caption { color: #d1dcd6; max-width: 24ch; font-size: .83rem; }
+.institutional-base .gold-caption { color: #e0cea1; }
+.base-status { position: relative; display: flex; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid #a6b9ac33; font: .68rem/1.8 var(--font-mono); color: #bacbc2; letter-spacing: .08em; }
+@keyframes archiveBeacon { 50% { opacity: .55; } }
+
+/* The icon occupies a fixed square: bars stay centred instead of sitting at the top. */
+.mobile-menu-btn { position: relative; flex: 0 0 46px; width: 46px; height: 46px; min-height: 46px; min-width: 46px; padding: 0; margin: 0; align-items: center; justify-content: center; gap: 5px; border-radius: 9px; }
+.mobile-menu-btn .saber-bar { display: block; flex: 0 0 2px; width: 22px; height: 2px; border-radius: 2px; transform-origin: center; transition: transform .22s ease,opacity .18s ease; }
+.mobile-menu-btn[aria-expanded="true"] .saber-bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.mobile-menu-btn[aria-expanded="true"] .saber-bar:nth-child(2) { opacity: 0; }
+.mobile-menu-btn[aria-expanded="true"] .saber-bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.main-nav { overscroll-behavior: contain; }
+.jersey-number { stroke-linejoin: round; }
+@media (min-width: 701px) and (max-width: 920px) { .institutional-base .holo-seals-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: .8rem; } .institutional-base .holo-seal-pod { padding-inline: .75rem; } .institutional-base .seal-medallion-frame { width: min(100%,150px); padding: 16px; } }
+@media (max-width: 700px) {
+ .institutional-base { padding: 1.5rem 1.2rem 1.8rem; }
+ .base-location { font-size: .7rem; letter-spacing: .035em; padding: .6rem; }
+ .base-wall { width: 9px; border-width: 2px; }
+ .base-wall-left { left: 4px; } .base-wall-right { right: 4px; }
+ .base-door-frame { inset: 7px; border-width: 9px; }
+ .institutional-base .holo-seals-grid { grid-template-columns: 1fr; gap: 1.1rem; }
+ .institutional-base .holo-seal-pod { padding: 1.8rem 1rem 1.3rem; }
+ .institutional-base .seal-medallion-frame { width: 185px; max-width: 100%; }
+ .base-status { flex-direction: column; gap: .25rem; text-align: center; font-size: .72rem; }
+}
+@media (max-width: 600px) {
+ .header-right-controls { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr) 46px; align-items: center; gap: .6rem; }
+ .header-right-controls > button { min-height: 46px; justify-content: center; }
+ .header-right-controls .mobile-menu-btn { margin: 0; }
+ .reading-size-toggle { gap: .4rem; padding-inline: .5rem; }
+ .btn-hyperdrive-toggle { padding-inline: .5rem; gap: .4rem; }
+ .main-nav { max-height: calc(100dvh - 124px); padding: .7rem 1rem max(.7rem,env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .base-beacon { animation: none; } .mobile-menu-btn .saber-bar { transition: none; } }
+
+/* Preserve the same canvas size when immersive mode hides the page scrollbar. */
+#galaxyCanvas { width: 100vw; height: 100vh; height: 100dvh; }
+
+/* A short touch echo stays visible over reading cards, without capturing gestures. */
+.constellation-touch-layer { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; z-index: 900; pointer-events: none; }
+body:is(.is-jumping,.is-cruising,.is-observing) .constellation-touch-layer { visibility: hidden; }
