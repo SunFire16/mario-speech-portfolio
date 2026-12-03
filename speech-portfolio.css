@@ -329,12 +329,18 @@
 
 /* ---------- Full-Stage Pure Decorative Vader Corridor (no prose wall) ---------- */
 .vader-corridor-section.vader-pure-stage {
-    padding: clamp(1rem, 2.5vw, 1.8rem);
+    padding: clamp(.9rem, 2vw, 1.5rem);
 }
 
 .vader-pure-stage .vader-hallway-stage {
     width: 100%;
-    min-height: clamp(240px, 42vw, 440px);
+    max-width: 960px;
+    margin-inline: auto;
+    min-height: 0;
+}
+
+.vader-pure-stage .vader-film {
+    aspect-ratio: 1280 / 536;
 }
 
 /* ---------- Pure Decorative Grievous Hologram Chamber (zero quiz/checklist text) ---------- */
