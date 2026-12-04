@@ -1,0 +1,92 @@
+{
+  "biography": {
+    "sourceName": "01-biography.mp4",
+    "sourceSize": 35321149,
+    "sourceMtimeMs": 1796341665833,
+    "compressedBytes": 8791479,
+    "duration": "02:54",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "informative": {
+    "sourceName": "02-informative.mp4",
+    "sourceSize": 38804214,
+    "sourceMtimeMs": 1796341771547,
+    "compressedBytes": 9742992,
+    "duration": "03:12",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "entertaining": {
+    "sourceName": "03-entertaining.mp4",
+    "sourceSize": 39291738,
+    "sourceMtimeMs": 1796341869584,
+    "compressedBytes": 10015158,
+    "duration": "03:14",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "demonstrative": {
+    "sourceName": "04-demonstrative.mp4",
+    "sourceSize": 49710347,
+    "sourceMtimeMs": 1793305673185,
+    "compressedBytes": 29547673,
+    "duration": "09:09",
+    "width": 576,
+    "height": 480,
+    "aspect": "landscape"
+  },
+  "persuasive": {
+    "sourceName": "05-persuasive.mp4",
+    "sourceSize": 45012509,
+    "sourceMtimeMs": 1796341968689,
+    "compressedBytes": 11148767,
+    "duration": "03:42",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "special-occasion": {
+    "sourceName": "06-special-occasion.mp4",
+    "sourceSize": 39373608,
+    "sourceMtimeMs": 1796341834543,
+    "compressedBytes": 9648950,
+    "duration": "03:14",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "motivational": {
+    "sourceName": "07-motivational.mp4",
+    "sourceSize": 41212649,
+    "sourceMtimeMs": 1796341786633,
+    "compressedBytes": 10084583,
+    "duration": "03:24",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "impromptu": {
+    "sourceName": "08-impromptu.mp4",
+    "sourceSize": 41076313,
+    "sourceMtimeMs": 1796342053529,
+    "compressedBytes": 10330869,
+    "duration": "03:23",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  },
+  "funeral": {
+    "sourceName": "09-funeral.mp4",
+    "sourceSize": 41543859,
+    "sourceMtimeMs": 1796342019110,
+    "compressedBytes": 10572048,
+    "duration": "03:25",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
+  }
+}
