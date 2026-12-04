@@ -88,5 +88,15 @@
     "width": 478,
     "height": 850,
     "aspect": "portrait"
+  },
+  "farewell": {
+    "sourceName": "10-farewell.mp4",
+    "sourceSize": 42214897,
+    "sourceMtimeMs": 1796342762643,
+    "compressedBytes": 10758862,
+    "duration": "03:28",
+    "width": 478,
+    "height": 850,
+    "aspect": "portrait"
   }
 }

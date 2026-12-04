@@ -180,6 +180,14 @@ window.SPEECH_PORTFOLIO_DATA = [
         "sectorCode": "ORBITAL SECTOR 11 // UNKNOWN REGIONS",
         "orbitTitle": "The distant horizon",
         "orbitMeta": "AHCH-TO · FIRST TEMPLE OCEAN",
-        "video": null
+        "video": {
+            "src": "assets/speeches/farewell.mp4",
+            "poster": "assets/speeches/farewell-poster.jpg",
+            "duration": "03:28",
+            "aspect": "portrait",
+            "width": 478,
+            "height": 850,
+            "sizeMb": 10.26
+        }
     }
 ];
