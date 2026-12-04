@@ -453,6 +453,11 @@
     color: var(--ink);
 }
 
+.holocron-theater-frame [hidden],
+.video-transmission-window [hidden] {
+    display: none !important;
+}
+
 .video-transmission-window.is-portrait video {
     width: min(100%, 24rem);
     max-height: 76vh;
@@ -460,10 +465,10 @@
 }
 
 .video-transmission-window.is-landscape video {
-    width: 100%;
-    max-width: 52rem;
-    max-height: 74vh;
-    aspect-ratio: 16 / 9;
+    width: min(100%, 52rem);
+    height: auto;
+    max-height: 76vh;
+    aspect-ratio: auto;
 }
 
 .video-transmission-window .evidence-btn[data-video-start] {

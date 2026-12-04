@@ -280,17 +280,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
             play.addEventListener('click', async () => {
                 play.disabled = true;
+                play.hidden = true;
+                video.controls = true;
                 status.textContent = 'Loading video…';
                 if (!video.src) video.src = video.dataset.src;
                 try {
                     await video.play();
-                    play.hidden = true;
-                    video.controls = true;
                     status.textContent = '';
                     video.focus({ preventScroll: true });
                 } catch {
-                    video.controls = true;
-                    play.hidden = true;
                     status.textContent = video.error ? 'The video could not load.' : 'Press Play to start.';
                 }
             });
@@ -298,7 +296,12 @@ document.addEventListener('DOMContentLoaded', () => {
             video.addEventListener('error', () => {
                 status.textContent = 'The video could not load.';
             });
-            video.addEventListener('play', () => window.spaceScore?.setVideoActive(true));
+            video.addEventListener('play', () => {
+                play.hidden = true;
+                video.controls = true;
+                status.textContent = '';
+                window.spaceScore?.setVideoActive(true);
+            });
             for (const ev of ['pause', 'ended', 'error']) {
                 video.addEventListener(ev, () => window.spaceScore?.setVideoActive(false));
             }
